@@ -3,11 +3,13 @@ title: "Human Activity Recognition Using Smartphone Sensors"
 subtitle: "Draft report"
 ---
 
-**Student:** [Add your name]
+**Student:** Bibodh Bhaila
+
+**Student ID:** 26140455
 
 **Course:** [Add course name]
 
-**Date:** [Add date]
+**Date:** 2 January 2027
 
 # 1. Introduction
 

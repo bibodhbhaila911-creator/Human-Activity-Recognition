@@ -105,7 +105,7 @@ A computer can recognise these six activities well using phone sensors. Logistic
 
 # 7. Code and Git link
 
-**Git link:** [Add your GitHub link here]
+**Git link:** <https://github.com/bibodhbhaila911-creator/Human-Activity-Recognition>
 
 The full code is in the notebook `ML-project.ipynb`. The main steps are below.
 
